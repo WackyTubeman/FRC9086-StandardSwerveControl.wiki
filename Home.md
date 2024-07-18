@@ -5,15 +5,10 @@ Current drive motor support:
 
  - REV Neo Brushless motor
 
----
-
 ## Usage
-
----
 
 ### DriveSystem.cpp
 
----
 Note: Swerve module objects are public but adjusting those may mess up these methods
 
 
@@ -49,11 +44,9 @@ Note: Swerve module objects are public but adjusting those may mess up these met
 `void DriveSystem::setAngleOffset(int offset1, int offset2, int offset3, int offset4);`
 >Sets the offset angles to whatever you specify
 
----
 
 ### SwerveModule.cpp
 
----
 Note: This is used automatically by DriveSystem, but you can access the swerves directly or make them yourself
 
 `SwerveModule::SwerveModule(int driveID, int steerID);`
@@ -74,7 +67,7 @@ Note: This is used automatically by DriveSystem, but you can access the swerves 
 `void SwerveModule::setDriveCoast(bool coast);`
 >Sets the drive motor to coast (true) or brake (false/default)
 
----
+
 ## Contact Information
 * Website: [frc9086.com](frc9086.com)
 * Email: [wildcatrobotics9086@gmail.com](WildcatRobotics9086@gmail.com)
