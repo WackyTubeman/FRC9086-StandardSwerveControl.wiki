@@ -1,7 +1,3 @@
-# FRC9086-StandardSwerveControl
-
----
-
 ## Description
 A standardized swerve module drive system for C++ created by FRC team 9086. This system should act as if it were plug and play. Input your motors and offsets, then use the drive methods, and you (should) have a working robot. Though every robot is different so expect some adjustment may be needed.
 
